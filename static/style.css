@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+}
+
+#chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: scroll;
+  padding: 15px;
+  padding-bottom: 80px;
+  margin-top: 60px; /* espacio para header */
+}
+
+/* estilo base (como antes, bonito) */
+.message {
+  background: #1e293b;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  max-width: 60%;
+  width: fit-content;
+}
+
+/* otros (izquierda) */
+.message.other {
+  margin-right: auto;
+}
+
+/* tus mensajes (derecha) */
+.message.me {
+  background: #22c55e;
+  margin-left: auto;
+}
+
+#input-container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #020617;
+  padding: 10px 20px;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+#messageInput {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box;
+}
+
+#counter {
+  font-size: 12px;
+  color: gray;
+  text-align: right;
+  margin-top: 5px;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #020617;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  z-index: 1000;
+}
